@@ -1,1 +1,66 @@
+name: 构建 macOS 应用
 
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:          # 也可以在 Actions 页面手动触发
+
+jobs:
+  build-macos:
+    # macos-14 = Apple Silicon (M1)，覆盖绝大多数在用的 Mac
+    # 需要 Intel 版可以再加一个 macos-13 的 job
+    runs-on: macos-14
+    timeout-minutes: 30
+
+    steps:
+      - name: 拉取代码
+        uses: actions/checkout@v4
+
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 确认环境
+        run: |
+          echo "Python: $(python3 --version)"
+          echo "架构: $(uname -m)"
+          echo "系统: $(sw_vers -productVersion)"
+
+      - name: 安装依赖
+        run: |
+          python3 -m pip install --upgrade pip
+          python3 -m pip install pyinstaller "pywebview>=4.4"
+          # pywebview 在 macOS 上依赖 pyobjc，显式装一遍更稳
+          python3 -m pip install pyobjc-framework-Cocoa pyobjc-framework-WebKit pyobjc-framework-Quartz
+
+      - name: 验证源码能跑
+        env:
+          DAIFEIMAO_HOME: ${{ runner.temp }}/dafeimao-test
+        run: |
+          echo "=== smoke ==="
+          python3 app_v2.py --smoke
+          echo "=== 单元测试 ==="
+          python3 -m unittest discover -s tests -t . -v 2>&1 | tail -20
+
+      - name: 打包 .app
+        run: |
+          python3 -m PyInstaller --clean --noconfirm build_dafeimao_mac.spec
+
+      - name: 检查产物
+        run: |
+          if [ ! -d "dist/大肥猫.app" ]; then
+            echo "::error::没生成 dist/大肥猫.app"
+            find dist -maxdepth 2 || true
+            exit 1
+          fi
+          ls -la dist/
+          du -sh "dist/大肥猫.app"
+
+      - name: 上传产物
+        uses: actions/upload-artifact@v4
+        with:
+          name: 大肥猫-macOS
+          path: dist/大肥猫.app
+          retention-days: 30
+          if-no-files-found: error
