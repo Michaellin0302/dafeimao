@@ -1,0 +1,82 @@
+{
+ "crops": {
+  "carrot": {
+   "stages": [
+    "stage_0.png",
+    "stage_1.png",
+    "stage_2.png",
+    "stage_3.png"
+   ],
+   "mature": "stage_3.png"
+  },
+  "wheat": {
+   "stages": [
+    "stage_0.png",
+    "stage_1.png",
+    "stage_2.png",
+    "stage_3.png"
+   ],
+   "mature": "stage_3.png"
+  },
+  "berry": {
+   "stages": [
+    "stage_0.png",
+    "stage_1.png",
+    "stage_2.png",
+    "stage_3.png"
+   ],
+   "mature": "stage_3.png"
+  },
+  "pumpkin": {
+   "stages": [
+    "stage_0.png",
+    "stage_1.png",
+    "stage_2.png",
+    "stage_3.png"
+   ],
+   "mature": "stage_3.png"
+  },
+  "sunflower": {
+   "stages": [
+    "stage_0.png",
+    "stage_1.png",
+    "stage_2.png",
+    "stage_3.png"
+   ],
+   "mature": "stage_3.png"
+  },
+  "succulent": {
+   "stages": [
+    "stage_0.png",
+    "stage_1.png",
+    "stage_2.png",
+    "stage_3.png"
+   ],
+   "mature": "stage_3.png"
+  },
+  "cactus": {
+   "stages": [
+    "stage_0.png",
+    "stage_1.png",
+    "stage_2.png",
+    "stage_3.png"
+   ],
+   "mature": "stage_3.png"
+  },
+  "pothos": {
+   "stages": [
+    "stage_0.png",
+    "stage_1.png",
+    "stage_2.png",
+    "stage_3.png"
+   ],
+   "mature": "stage_3.png"
+  }
+ },
+ "plots": [
+  "empty.png",
+  "soil.png",
+  "watered.png"
+ ],
+ "status": "provisional"
+}

@@ -1,0 +1,588 @@
+{
+ "schema": 1,
+ "pack": "preview3-soft-v2",
+ "status": "provisional",
+ "companions": {
+  "cat/cream": {
+   "canvas": [
+    160,
+    150
+   ],
+   "anchor": [
+    80,
+    143
+   ],
+   "bubble": [
+    8,
+    4,
+    152,
+    44
+   ],
+   "interaction": [
+    26,
+    14,
+    134,
+    146
+   ],
+   "frames": {
+    "idle": {
+     "frames": [
+      "pets/cat/idle_00.png",
+      "pets/cat/idle_01.png"
+     ],
+     "fps": 3,
+     "loop": true
+    },
+    "blink": {
+     "frames": [
+      "pets/cat/blink_00.png"
+     ],
+     "fps": 6,
+     "loop": false
+    },
+    "happy": {
+     "frames": [
+      "pets/cat/happy_00.png",
+      "pets/cat/happy_01.png"
+     ],
+     "fps": 6,
+     "loop": false
+    },
+    "eat": {
+     "frames": [
+      "pets/cat/eat_00.png",
+      "pets/cat/eat_01.png"
+     ],
+     "fps": 6,
+     "loop": true
+    },
+    "play": {
+     "frames": [
+      "pets/cat/play_00.png",
+      "pets/cat/play_01.png"
+     ],
+     "fps": 6,
+     "loop": true
+    },
+    "sleep": {
+     "frames": [
+      "pets/cat/sleep_00.png"
+     ],
+     "fps": 3,
+     "loop": false
+    },
+    "wake": {
+     "frames": [
+      "pets/cat/wake_00.png",
+      "pets/cat/wake_01.png"
+     ],
+     "fps": 6,
+     "loop": false
+    }
+   },
+   "fallback": "idle"
+  },
+  "cat/peach": {
+   "canvas": [
+    160,
+    150
+   ],
+   "anchor": [
+    80,
+    143
+   ],
+   "bubble": [
+    8,
+    4,
+    152,
+    44
+   ],
+   "interaction": [
+    26,
+    14,
+    134,
+    146
+   ],
+   "frames": {
+    "idle": {
+     "frames": [
+      "pets/cat/idle_00.png",
+      "pets/cat/idle_01.png"
+     ],
+     "fps": 3,
+     "loop": true
+    },
+    "blink": {
+     "frames": [
+      "pets/cat/blink_00.png"
+     ],
+     "fps": 6,
+     "loop": false
+    },
+    "happy": {
+     "frames": [
+      "pets/cat/happy_00.png",
+      "pets/cat/happy_01.png"
+     ],
+     "fps": 6,
+     "loop": false
+    },
+    "eat": {
+     "frames": [
+      "pets/cat/eat_00.png",
+      "pets/cat/eat_01.png"
+     ],
+     "fps": 6,
+     "loop": true
+    },
+    "play": {
+     "frames": [
+      "pets/cat/play_00.png",
+      "pets/cat/play_01.png"
+     ],
+     "fps": 6,
+     "loop": true
+    },
+    "sleep": {
+     "frames": [
+      "pets/cat/sleep_00.png"
+     ],
+     "fps": 3,
+     "loop": false
+    },
+    "wake": {
+     "frames": [
+      "pets/cat/wake_00.png",
+      "pets/cat/wake_01.png"
+     ],
+     "fps": 6,
+     "loop": false
+    }
+   },
+   "fallback": "idle"
+  },
+  "dog/oatmeal": {
+   "canvas": [
+    160,
+    150
+   ],
+   "anchor": [
+    80,
+    143
+   ],
+   "bubble": [
+    8,
+    4,
+    152,
+    44
+   ],
+   "interaction": [
+    26,
+    14,
+    134,
+    146
+   ],
+   "frames": {
+    "idle": {
+     "frames": [
+      "pets/dog/idle_00.png",
+      "pets/dog/idle_01.png"
+     ],
+     "fps": 3,
+     "loop": true
+    },
+    "blink": {
+     "frames": [
+      "pets/dog/blink_00.png"
+     ],
+     "fps": 6,
+     "loop": false
+    },
+    "happy": {
+     "frames": [
+      "pets/dog/happy_00.png",
+      "pets/dog/happy_01.png"
+     ],
+     "fps": 6,
+     "loop": false
+    },
+    "eat": {
+     "frames": [
+      "pets/dog/eat_00.png",
+      "pets/dog/eat_01.png"
+     ],
+     "fps": 6,
+     "loop": true
+    },
+    "play": {
+     "frames": [
+      "pets/dog/play_00.png",
+      "pets/dog/play_01.png"
+     ],
+     "fps": 6,
+     "loop": true
+    },
+    "sleep": {
+     "frames": [
+      "pets/dog/sleep_00.png"
+     ],
+     "fps": 3,
+     "loop": false
+    },
+    "wake": {
+     "frames": [
+      "pets/dog/wake_00.png",
+      "pets/dog/wake_01.png"
+     ],
+     "fps": 6,
+     "loop": false
+    }
+   },
+   "fallback": "idle"
+  },
+  "dog/caramel": {
+   "canvas": [
+    160,
+    150
+   ],
+   "anchor": [
+    80,
+    143
+   ],
+   "bubble": [
+    8,
+    4,
+    152,
+    44
+   ],
+   "interaction": [
+    26,
+    14,
+    134,
+    146
+   ],
+   "frames": {
+    "idle": {
+     "frames": [
+      "pets/dog/idle_00.png",
+      "pets/dog/idle_01.png"
+     ],
+     "fps": 3,
+     "loop": true
+    },
+    "blink": {
+     "frames": [
+      "pets/dog/blink_00.png"
+     ],
+     "fps": 6,
+     "loop": false
+    },
+    "happy": {
+     "frames": [
+      "pets/dog/happy_00.png",
+      "pets/dog/happy_01.png"
+     ],
+     "fps": 6,
+     "loop": false
+    },
+    "eat": {
+     "frames": [
+      "pets/dog/eat_00.png",
+      "pets/dog/eat_01.png"
+     ],
+     "fps": 6,
+     "loop": true
+    },
+    "play": {
+     "frames": [
+      "pets/dog/play_00.png",
+      "pets/dog/play_01.png"
+     ],
+     "fps": 6,
+     "loop": true
+    },
+    "sleep": {
+     "frames": [
+      "pets/dog/sleep_00.png"
+     ],
+     "fps": 3,
+     "loop": false
+    },
+    "wake": {
+     "frames": [
+      "pets/dog/wake_00.png",
+      "pets/dog/wake_01.png"
+     ],
+     "fps": 6,
+     "loop": false
+    }
+   },
+   "fallback": "idle"
+  }
+ },
+ "crops": {
+  "carrot": {
+   "stages": [
+    "farm/crops/carrot/stage_0.png",
+    "farm/crops/carrot/stage_1.png",
+    "farm/crops/carrot/stage_2.png",
+    "farm/crops/carrot/stage_3.png"
+   ],
+   "icon": "farm/crops/carrot/icon.png",
+   "anchor": "bottom-center",
+   "logical": [
+    72,
+    72
+   ]
+  },
+  "wheat": {
+   "stages": [
+    "farm/crops/wheat/stage_0.png",
+    "farm/crops/wheat/stage_1.png",
+    "farm/crops/wheat/stage_2.png",
+    "farm/crops/wheat/stage_3.png"
+   ],
+   "icon": "farm/crops/wheat/icon.png",
+   "anchor": "bottom-center",
+   "logical": [
+    72,
+    72
+   ]
+  },
+  "berry": {
+   "stages": [
+    "farm/crops/berry/stage_0.png",
+    "farm/crops/berry/stage_1.png",
+    "farm/crops/berry/stage_2.png",
+    "farm/crops/berry/stage_3.png"
+   ],
+   "icon": "farm/crops/berry/icon.png",
+   "anchor": "bottom-center",
+   "logical": [
+    72,
+    72
+   ]
+  },
+  "pumpkin": {
+   "stages": [
+    "farm/crops/pumpkin/stage_0.png",
+    "farm/crops/pumpkin/stage_1.png",
+    "farm/crops/pumpkin/stage_2.png",
+    "farm/crops/pumpkin/stage_3.png"
+   ],
+   "icon": "farm/crops/pumpkin/icon.png",
+   "anchor": "bottom-center",
+   "logical": [
+    72,
+    72
+   ]
+  },
+  "sunflower": {
+   "stages": [
+    "farm/crops/sunflower/stage_0.png",
+    "farm/crops/sunflower/stage_1.png",
+    "farm/crops/sunflower/stage_2.png",
+    "farm/crops/sunflower/stage_3.png"
+   ],
+   "icon": "farm/crops/sunflower/icon.png",
+   "anchor": "bottom-center",
+   "logical": [
+    72,
+    72
+   ]
+  },
+  "succulent": {
+   "stages": [
+    "farm/crops/succulent/stage_0.png",
+    "farm/crops/succulent/stage_1.png",
+    "farm/crops/succulent/stage_2.png",
+    "farm/crops/succulent/stage_3.png"
+   ],
+   "icon": "farm/crops/succulent/icon.png",
+   "anchor": "bottom-center",
+   "logical": [
+    72,
+    72
+   ]
+  },
+  "cactus": {
+   "stages": [
+    "farm/crops/cactus/stage_0.png",
+    "farm/crops/cactus/stage_1.png",
+    "farm/crops/cactus/stage_2.png",
+    "farm/crops/cactus/stage_3.png"
+   ],
+   "icon": "farm/crops/cactus/icon.png",
+   "anchor": "bottom-center",
+   "logical": [
+    72,
+    72
+   ]
+  },
+  "pothos": {
+   "stages": [
+    "farm/crops/pothos/stage_0.png",
+    "farm/crops/pothos/stage_1.png",
+    "farm/crops/pothos/stage_2.png",
+    "farm/crops/pothos/stage_3.png"
+   ],
+   "icon": "farm/crops/pothos/icon.png",
+   "anchor": "bottom-center",
+   "logical": [
+    72,
+    72
+   ]
+  }
+ },
+ "fish": {
+  "crucian": {
+   "frames": [
+    "pond/fish/crucian/swim_00.png",
+    "pond/fish/crucian/swim_01.png",
+    "pond/fish/crucian/swim_02.png"
+   ],
+   "thumb": "pond/fish/crucian/thumb.png",
+   "fps": 3,
+   "loop": true,
+   "logical": [
+    72,
+    44
+   ],
+   "mirror": true
+  },
+  "carp": {
+   "frames": [
+    "pond/fish/carp/swim_00.png",
+    "pond/fish/carp/swim_01.png",
+    "pond/fish/carp/swim_02.png"
+   ],
+   "thumb": "pond/fish/carp/thumb.png",
+   "fps": 3,
+   "loop": true,
+   "logical": [
+    72,
+    44
+   ],
+   "mirror": true
+  },
+  "grass": {
+   "frames": [
+    "pond/fish/grass/swim_00.png",
+    "pond/fish/grass/swim_01.png",
+    "pond/fish/grass/swim_02.png"
+   ],
+   "thumb": "pond/fish/grass/thumb.png",
+   "fps": 3,
+   "loop": true,
+   "logical": [
+    72,
+    44
+   ],
+   "mirror": true
+  },
+  "bass": {
+   "frames": [
+    "pond/fish/bass/swim_00.png",
+    "pond/fish/bass/swim_01.png",
+    "pond/fish/bass/swim_02.png"
+   ],
+   "thumb": "pond/fish/bass/thumb.png",
+   "fps": 3,
+   "loop": true,
+   "logical": [
+    72,
+    44
+   ],
+   "mirror": true
+  },
+  "koi": {
+   "frames": [
+    "pond/fish/koi/swim_00.png",
+    "pond/fish/koi/swim_01.png",
+    "pond/fish/koi/swim_02.png"
+   ],
+   "thumb": "pond/fish/koi/thumb.png",
+   "fps": 3,
+   "loop": true,
+   "logical": [
+    72,
+    44
+   ],
+   "mirror": true
+  },
+  "moon": {
+   "frames": [
+    "pond/fish/moon/swim_00.png",
+    "pond/fish/moon/swim_01.png",
+    "pond/fish/moon/swim_02.png"
+   ],
+   "thumb": "pond/fish/moon/thumb.png",
+   "fps": 3,
+   "loop": true,
+   "logical": [
+    72,
+    44
+   ],
+   "mirror": true
+  },
+  "arowana": {
+   "frames": [
+    "pond/fish/arowana/swim_00.png",
+    "pond/fish/arowana/swim_01.png",
+    "pond/fish/arowana/swim_02.png"
+   ],
+   "thumb": "pond/fish/arowana/thumb.png",
+   "fps": 3,
+   "loop": true,
+   "logical": [
+    72,
+    44
+   ],
+   "mirror": true
+  },
+  "angel": {
+   "frames": [
+    "pond/fish/angel/swim_00.png",
+    "pond/fish/angel/swim_01.png",
+    "pond/fish/angel/swim_02.png"
+   ],
+   "thumb": "pond/fish/angel/thumb.png",
+   "fps": 3,
+   "loop": true,
+   "logical": [
+    72,
+    44
+   ],
+   "mirror": true
+  }
+ },
+ "crab": {
+  "frames": [
+   "pond/crab/walk_00.png",
+   "pond/crab/walk_01.png",
+   "pond/crab/walk_02.png"
+  ],
+  "fps": 3,
+  "logical": [
+   52,
+   40
+  ]
+ },
+ "plants": {
+  "ribbon": [
+   "pond/plants/ribbon_00.png",
+   "pond/plants/ribbon_01.png",
+   "pond/plants/ribbon_02.png"
+  ],
+  "cluster": [
+   "pond/plants/cluster_00.png",
+   "pond/plants/cluster_01.png",
+   "pond/plants/cluster_02.png"
+  ],
+  "tall": [
+   "pond/plants/tall_00.png",
+   "pond/plants/tall_01.png",
+   "pond/plants/tall_02.png"
+  ]
+ }
+}

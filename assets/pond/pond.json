@@ -1,0 +1,101 @@
+{
+ "fish": {
+  "crucian": {
+   "frames": [
+    "swim_00.png",
+    "swim_01.png",
+    "swim_02.png"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "carp": {
+   "frames": [
+    "swim_00.png",
+    "swim_01.png",
+    "swim_02.png"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "grass": {
+   "frames": [
+    "swim_00.png",
+    "swim_01.png",
+    "swim_02.png"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "bass": {
+   "frames": [
+    "swim_00.png",
+    "swim_01.png",
+    "swim_02.png"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "koi": {
+   "frames": [
+    "swim_00.png",
+    "swim_01.png",
+    "swim_02.png"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "moon": {
+   "frames": [
+    "swim_00.png",
+    "swim_01.png",
+    "swim_02.png"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "arowana": {
+   "frames": [
+    "swim_00.png",
+    "swim_01.png",
+    "swim_02.png"
+   ],
+   "fps": 3,
+   "loop": true
+  },
+  "angel": {
+   "frames": [
+    "swim_00.png",
+    "swim_01.png",
+    "swim_02.png"
+   ],
+   "fps": 3,
+   "loop": true
+  }
+ },
+ "crab": {
+  "frames": [
+   "walk_00.png",
+   "walk_01.png",
+   "walk_02.png"
+  ],
+  "fps": 3
+ },
+ "plants": {
+  "broad": [
+   "broad_00.png",
+   "broad_01.png",
+   "broad_02.png"
+  ],
+  "ribbon": [
+   "ribbon_00.png",
+   "ribbon_01.png",
+   "ribbon_02.png"
+  ]
+ },
+ "ripples": [
+  "ripple_00.png",
+  "ripple_01.png"
+ ],
+ "status": "provisional"
+}

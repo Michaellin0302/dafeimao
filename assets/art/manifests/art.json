@@ -1,0 +1,1000 @@
+{
+  "schema_version": 2,
+  "art_pack_version": "preview3-batch2",
+  "sources": {
+    "ready": "art_ready/（RGBA 成品，原样使用，不改 alpha）",
+    "sliced": "art_source/sliced/（白底拼版切图，经 tools/matte.py 抠图）"
+  },
+  "note": "静态图，无逐帧动画。成品图直接导入，不做二次抠图。",
+  "anchor_system": "归一化坐标，左上原点；(0.5,1.0)=底部中心，(0.5,0.5)=中心",
+  "crop": {
+    "carrot": {
+      "entity_id": "carrot",
+      "stages": {
+        "0": "farm/crops/carrot/stage_01.png",
+        "1": "farm/crops/carrot/stage_02.png",
+        "2": "farm/crops/carrot/stage_02.png",
+        "3": "farm/crops/carrot/stage_04.png"
+      },
+      "anchor": [
+        0.5,
+        1.0
+      ],
+      "anchor_px": [
+        160,
+        286
+      ],
+      "canvas": [
+        320,
+        320
+      ],
+      "review": "ok",
+      "review_note": "逻辑阶段 2 复用源图阶段 2",
+      "assets": {
+        "0": {
+          "path": "farm/crops/carrot/stage_01.png",
+          "pixel": [
+            320,
+            320
+          ],
+          "mode": "RGBA",
+          "source": "ready",
+          "source_file": "carrot_stage_01.png"
+        },
+        "1": {
+          "path": "farm/crops/carrot/stage_02.png",
+          "pixel": [
+            320,
+            320
+          ],
+          "mode": "RGBA",
+          "source": "ready",
+          "source_file": "carrot_stage_02.png"
+        },
+        "2": {
+          "path": "farm/crops/carrot/stage_02.png",
+          "pixel": [
+            320,
+            320
+          ],
+          "mode": "RGBA",
+          "source": "ready",
+          "source_file": "carrot_stage_02.png"
+        },
+        "3": {
+          "path": "farm/crops/carrot/stage_04.png",
+          "pixel": [
+            190,
+            194
+          ],
+          "mode": "RGBA",
+          "source": "sliced",
+          "source_file": "crop_carrot_plant.png"
+        }
+      }
+    },
+    "wheat": {
+      "entity_id": "wheat",
+      "stages": {
+        "0": "farm/crops/wheat/stage_01.png",
+        "1": "farm/crops/wheat/stage_02.png",
+        "2": "farm/crops/wheat/stage_02.png",
+        "3": "farm/crops/wheat/stage_04.png"
+      },
+      "anchor": [
+        0.5,
+        1.0
+      ],
+      "anchor_px": [
+        160,
+        286
+      ],
+      "canvas": [
+        320,
+        320
+      ],
+      "review": "ok",
+      "review_note": "逻辑阶段 2 复用源图阶段 2",
+      "assets": {
+        "0": {
+          "path": "farm/crops/wheat/stage_01.png",
+          "pixel": [
+            320,
+            320
+          ],
+          "mode": "RGBA",
+          "source": "ready",
+          "source_file": "wheat_stage_01.png"
+        },
+        "1": {
+          "path": "farm/crops/wheat/stage_02.png",
+          "pixel": [
+            320,
+            320
+          ],
+          "mode": "RGBA",
+          "source": "ready",
+          "source_file": "wheat_stage_02.png"
+        },
+        "2": {
+          "path": "farm/crops/wheat/stage_02.png",
+          "pixel": [
+            320,
+            320
+          ],
+          "mode": "RGBA",
+          "source": "ready",
+          "source_file": "wheat_stage_02.png"
+        },
+        "3": {
+          "path": "farm/crops/wheat/stage_04.png",
+          "pixel": [
+            168,
+            190
+          ],
+          "mode": "RGBA",
+          "source": "sliced",
+          "source_file": "crop_wheat_plant.png"
+        }
+      }
+    },
+    "berry": {
+      "entity_id": "berry",
+      "stages": {
+        "0": "farm/crops/berry/stage_01.png",
+        "1": "farm/crops/berry/stage_02.png",
+        "2": "farm/crops/berry/stage_02.png",
+        "3": "farm/crops/berry/stage_04.png"
+      },
+      "anchor": [
+        0.5,
+        1.0
+      ],
+      "anchor_px": [
+        160,
+        286
+      ],
+      "canvas": [
+        320,
+        320
+      ],
+      "review": "ok",
+      "review_note": "逻辑阶段 2 复用源图阶段 2",
+      "assets": {
+        "0": {
+          "path": "farm/crops/berry/stage_01.png",
+          "pixel": [
+            320,
+            320
+          ],
+          "mode": "RGBA",
+          "source": "ready",
+          "source_file": "berry_stage_01.png"
+        },
+        "1": {
+          "path": "farm/crops/berry/stage_02.png",
+          "pixel": [
+            320,
+            320
+          ],
+          "mode": "RGBA",
+          "source": "ready",
+          "source_file": "berry_stage_02.png"
+        },
+        "2": {
+          "path": "farm/crops/berry/stage_02.png",
+          "pixel": [
+            320,
+            320
+          ],
+          "mode": "RGBA",
+          "source": "ready",
+          "source_file": "berry_stage_02.png"
+        },
+        "3": {
+          "path": "farm/crops/berry/stage_04.png",
+          "pixel": [
+            195,
+            168
+          ],
+          "mode": "RGBA",
+          "source": "sliced",
+          "source_file": "crop_berry_plant.png"
+        }
+      }
+    },
+    "pumpkin": {
+      "entity_id": "pumpkin",
+      "stages": {
+        "0": "farm/crops/pumpkin/stage_01.png",
+        "1": "farm/crops/pumpkin/stage_02.png",
+        "2": "farm/crops/pumpkin/stage_03.png",
+        "3": "farm/crops/pumpkin/stage_04.png"
+      },
+      "anchor": [
+        0.5,
+        1.0
+      ],
+      "anchor_px": [
+        160,
+        286
+      ],
+      "canvas": [
+        320,
+        320
+      ],
+      "review": "ok",
+      "review_note": "四个阶段均为该作物专属素材",
+      "assets": {
+        "0": {
+          "path": "farm/crops/pumpkin/stage_01.png",
+          "pixel": [
+            320,
+            320
+          ],
+          "mode": "RGBA",
+          "source": "ready",
+          "source_file": "pumpkin_stage_01.png"
+        },
+        "1": {
+          "path": "farm/crops/pumpkin/stage_02.png",
+          "pixel": [
+            320,
+            320
+          ],
+          "mode": "RGBA",
+          "source": "ready",
+          "source_file": "pumpkin_stage_02.png"
+        },
+        "2": {
+          "path": "farm/crops/pumpkin/stage_03.png",
+          "pixel": [
+            242,
+            183
+          ],
+          "mode": "RGBA",
+          "source": "sliced",
+          "source_file": "crop_pumpkin_s03.png"
+        },
+        "3": {
+          "path": "farm/crops/pumpkin/stage_04.png",
+          "pixel": [
+            280,
+            212
+          ],
+          "mode": "RGBA",
+          "source": "sliced",
+          "source_file": "crop_pumpkin_s04.png"
+        }
+      }
+    },
+    "sunflower": {
+      "entity_id": "sunflower",
+      "stages": {
+        "0": "farm/crops/sunflower/stage_01.png",
+        "1": "farm/crops/sunflower/stage_02.png",
+        "2": "farm/crops/sunflower/stage_03.png",
+        "3": "farm/crops/sunflower/stage_04.png"
+      },
+      "anchor": [
+        0.5,
+        1.0
+      ],
+      "anchor_px": [
+        160,
+        286
+      ],
+      "canvas": [
+        320,
+        320
+      ],
+      "review": "ok",
+      "review_note": "四个阶段均为该作物专属素材",
+      "assets": {
+        "0": {
+          "path": "farm/crops/sunflower/stage_01.png",
+          "pixel": [
+            320,
+            320
+          ],
+          "mode": "RGBA",
+          "source": "ready",
+          "source_file": "sunflower_stage_01.png"
+        },
+        "1": {
+          "path": "farm/crops/sunflower/stage_02.png",
+          "pixel": [
+            320,
+            320
+          ],
+          "mode": "RGBA",
+          "source": "ready",
+          "source_file": "sunflower_stage_02.png"
+        },
+        "2": {
+          "path": "farm/crops/sunflower/stage_03.png",
+          "pixel": [
+            186,
+            231
+          ],
+          "mode": "RGBA",
+          "source": "sliced",
+          "source_file": "crop_sunflower_s03.png"
+        },
+        "3": {
+          "path": "farm/crops/sunflower/stage_04.png",
+          "pixel": [
+            197,
+            270
+          ],
+          "mode": "RGBA",
+          "source": "sliced",
+          "source_file": "crop_sunflower_s04.png"
+        }
+      }
+    },
+    "succulent": {
+      "entity_id": "succulent",
+      "stages": {
+        "0": "farm/crops/succulent/stage_01.png",
+        "1": "farm/crops/succulent/stage_02.png",
+        "2": "farm/crops/succulent/stage_03.png",
+        "3": "farm/crops/succulent/stage_04.png"
+      },
+      "anchor": [
+        0.5,
+        1.0
+      ],
+      "anchor_px": [
+        160,
+        286
+      ],
+      "canvas": [
+        320,
+        320
+      ],
+      "review": "ok",
+      "review_note": "四个阶段均为该作物专属素材",
+      "assets": {
+        "0": {
+          "path": "farm/crops/succulent/stage_01.png",
+          "pixel": [
+            320,
+            320
+          ],
+          "mode": "RGBA",
+          "source": "ready",
+          "source_file": "succulent_stage_01.png"
+        },
+        "1": {
+          "path": "farm/crops/succulent/stage_02.png",
+          "pixel": [
+            320,
+            320
+          ],
+          "mode": "RGBA",
+          "source": "ready",
+          "source_file": "succulent_stage_02.png"
+        },
+        "2": {
+          "path": "farm/crops/succulent/stage_03.png",
+          "pixel": [
+            197,
+            130
+          ],
+          "mode": "RGBA",
+          "source": "sliced",
+          "source_file": "crop_succulent_s03.png"
+        },
+        "3": {
+          "path": "farm/crops/succulent/stage_04.png",
+          "pixel": [
+            278,
+            180
+          ],
+          "mode": "RGBA",
+          "source": "sliced",
+          "source_file": "crop_succulent_s04.png"
+        }
+      }
+    },
+    "cactus": {
+      "entity_id": "cactus",
+      "stages": {
+        "0": "farm/crops/cactus/stage_01.png",
+        "1": "farm/crops/cactus/stage_02.png",
+        "2": "farm/crops/cactus/stage_03.png",
+        "3": "farm/crops/cactus/stage_04.png"
+      },
+      "anchor": [
+        0.5,
+        1.0
+      ],
+      "anchor_px": [
+        160,
+        286
+      ],
+      "canvas": [
+        320,
+        320
+      ],
+      "review": "ok",
+      "review_note": "四个阶段均为该作物专属素材",
+      "assets": {
+        "0": {
+          "path": "farm/crops/cactus/stage_01.png",
+          "pixel": [
+            320,
+            320
+          ],
+          "mode": "RGBA",
+          "source": "ready",
+          "source_file": "cactus_stage_01.png"
+        },
+        "1": {
+          "path": "farm/crops/cactus/stage_02.png",
+          "pixel": [
+            320,
+            320
+          ],
+          "mode": "RGBA",
+          "source": "ready",
+          "source_file": "cactus_stage_02.png"
+        },
+        "2": {
+          "path": "farm/crops/cactus/stage_03.png",
+          "pixel": [
+            124,
+            169
+          ],
+          "mode": "RGBA",
+          "source": "sliced",
+          "source_file": "crop_cactus_s03.png"
+        },
+        "3": {
+          "path": "farm/crops/cactus/stage_04.png",
+          "pixel": [
+            192,
+            208
+          ],
+          "mode": "RGBA",
+          "source": "sliced",
+          "source_file": "crop_cactus_s04.png"
+        }
+      }
+    },
+    "pothos": {
+      "entity_id": "pothos",
+      "stages": {
+        "0": "farm/crops/pothos/stage_01.png",
+        "1": "farm/crops/pothos/stage_02.png",
+        "2": "farm/crops/pothos/stage_03.png",
+        "3": "farm/crops/pothos/stage_04.png"
+      },
+      "anchor": [
+        0.5,
+        1.0
+      ],
+      "anchor_px": [
+        160,
+        286
+      ],
+      "canvas": [
+        320,
+        320
+      ],
+      "review": "ok",
+      "review_note": "四个阶段均为该作物专属素材",
+      "assets": {
+        "0": {
+          "path": "farm/crops/pothos/stage_01.png",
+          "pixel": [
+            320,
+            320
+          ],
+          "mode": "RGBA",
+          "source": "ready",
+          "source_file": "pothos_stage_01.png"
+        },
+        "1": {
+          "path": "farm/crops/pothos/stage_02.png",
+          "pixel": [
+            320,
+            320
+          ],
+          "mode": "RGBA",
+          "source": "ready",
+          "source_file": "pothos_stage_02.png"
+        },
+        "2": {
+          "path": "farm/crops/pothos/stage_03.png",
+          "pixel": [
+            229,
+            160
+          ],
+          "mode": "RGBA",
+          "source": "sliced",
+          "source_file": "crop_pothos_s03.png"
+        },
+        "3": {
+          "path": "farm/crops/pothos/stage_04.png",
+          "pixel": [
+            280,
+            217
+          ],
+          "mode": "RGBA",
+          "source": "sliced",
+          "source_file": "crop_pothos_s04.png"
+        }
+      }
+    }
+  },
+  "fish": {
+    "crucian": {
+      "path": "pond/fish/crucian.png",
+      "pixel": [
+        206,
+        89
+      ],
+      "mode": "RGBA",
+      "source": "sliced",
+      "source_file": "fish_silver_slender.png",
+      "entity_id": "crucian",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "review": "ok",
+      "review_note": "细长小身、叉尾、银灰 —— 鲫鱼的体型",
+      "mirror": true
+    },
+    "carp": {
+      "path": "pond/fish/carp.png",
+      "pixel": [
+        193,
+        127
+      ],
+      "mode": "RGBA",
+      "source": "sliced",
+      "source_file": "fish_gold_highbody.png",
+      "entity_id": "carp",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "review": "ok",
+      "review_note": "圆胖高背、金鳞 —— 鲤鱼的体型",
+      "mirror": true
+    },
+    "grass": {
+      "path": "pond/fish/grass.png",
+      "pixel": [
+        197,
+        127
+      ],
+      "mode": "RGBA",
+      "source": "sliced",
+      "source_file": "fish_olive_striped.png",
+      "entity_id": "grass",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "review": "ok",
+      "review_note": "长条、橄榄绿、方正尾 —— 草鱼的体型",
+      "mirror": true
+    },
+    "bass": {
+      "path": "pond/fish/bass.png",
+      "pixel": [
+        213,
+        103
+      ],
+      "mode": "RGBA",
+      "source": "sliced",
+      "source_file": "fish_bluegray_slim.png",
+      "entity_id": "bass",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "review": "ok",
+      "review_note": "细长、蓝灰、棘状背鳍 —— 鲈鱼的体型",
+      "mirror": true
+    },
+    "koi": {
+      "path": "pond/fish/koi.png",
+      "pixel": [
+        206,
+        105
+      ],
+      "mode": "RGBA",
+      "source": "sliced",
+      "source_file": "fish_cream_koi.png",
+      "entity_id": "koi",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "review": "ok",
+      "review_note": "奶油底 + 杏色斑、宽尾 —— 锦鲤",
+      "mirror": true
+    },
+    "moon": {
+      "path": "pond/fish/moon.png",
+      "pixel": [
+        200,
+        155
+      ],
+      "mode": "RGBA",
+      "source": "sliced",
+      "source_file": "fish_peach_fantail.png",
+      "entity_id": "moon",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "review": "ok",
+      "review_note": "淡桃色、扇形长鳍 —— 月光鱼",
+      "mirror": true
+    },
+    "arowana": {
+      "path": "pond/fish/arowana.png",
+      "pixel": [
+        320,
+        240
+      ],
+      "mode": "RGBA",
+      "source": "ready",
+      "source_file": "arowana_gold.png",
+      "entity_id": "arowana",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "review": "ok",
+      "review_note": "细长短身 + 金色调 —— 金龙鱼（第二批已调色）",
+      "mirror": true
+    },
+    "angel": {
+      "path": "pond/fish/angel.png",
+      "pixel": [
+        693,
+        1080
+      ],
+      "mode": "RGBA",
+      "source": "sliced",
+      "source_file": "fish_angelfish.png",
+      "entity_id": "angel",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "review": "ok",
+      "review_note": "高身体、上下长鳍、腹部丝状鳍 —— 神仙鱼",
+      "mirror": true
+    }
+  },
+  "pet": {
+    "cat": {
+      "awake": {
+        "path": "pets/cat/awake.png",
+        "pixel": [
+          1312,
+          1199
+        ],
+        "mode": "RGBA",
+        "source": "sliced",
+        "source_file": "pet_cat_awake.png",
+        "entity_id": "cat",
+        "pose": "awake",
+        "states": [
+          "idle",
+          "blink",
+          "happy",
+          "eat",
+          "play",
+          "wake"
+        ],
+        "anchor": [
+          0.5,
+          1.0
+        ],
+        "review": "ok",
+        "animation": "soft-tail-ears-v1"
+      },
+      "sleep": {
+        "path": "pets/cat/sleep.png",
+        "pixel": [
+          1536,
+          1024
+        ],
+        "mode": "RGBA",
+        "source": "sliced",
+        "source_file": "pet_cat_sleep.png",
+        "entity_id": "cat",
+        "pose": "sleep",
+        "states": [
+          "sleep"
+        ],
+        "anchor": [
+          0.5,
+          1.0
+        ],
+        "review": "ok",
+        "source_rect": [
+          116,
+          171,
+          1302,
+          721
+        ],
+        "display_width": 180
+      },
+      "fallback": "awake"
+    },
+    "dog": {
+      "awake": {
+        "path": "pets/dog/awake.png",
+        "pixel": [
+          152,
+          160
+        ],
+        "mode": "RGBA",
+        "source": "sliced",
+        "source_file": "pet_dog_awake.png",
+        "entity_id": "dog",
+        "pose": "awake",
+        "states": [
+          "idle",
+          "blink",
+          "happy",
+          "eat",
+          "play",
+          "wake"
+        ],
+        "anchor": [
+          0.5,
+          1.0
+        ],
+        "review": "ok"
+      },
+      "sleep": {
+        "path": "pets/dog/sleep.png",
+        "pixel": [
+          172,
+          102
+        ],
+        "mode": "RGBA",
+        "source": "sliced",
+        "source_file": "pet_dog_sleep.png",
+        "entity_id": "dog",
+        "pose": "sleep",
+        "states": [
+          "sleep"
+        ],
+        "anchor": [
+          0.5,
+          1.0
+        ],
+        "review": "ok"
+      },
+      "fallback": "awake"
+    }
+  },
+  "plot": {
+    "empty": {
+      "path": "farm/plots/empty.png",
+      "pixel": [
+        320,
+        240
+      ],
+      "mode": "RGBA",
+      "source": "ready",
+      "source_file": "dirt_plain.png",
+      "entity_id": "empty",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "review": "ok"
+    },
+    "watered": {
+      "path": "farm/plots/watered.png",
+      "pixel": [
+        320,
+        240
+      ],
+      "mode": "RGBA",
+      "source": "ready",
+      "source_file": "dirt_watered.png",
+      "entity_id": "watered",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "review": "ok"
+    },
+    "sprout_small": {
+      "path": "farm/sprouts/small.png",
+      "pixel": [
+        124,
+        78
+      ],
+      "mode": "RGBA",
+      "source": "sliced",
+      "source_file": "crop_sprout_small.png",
+      "entity_id": "small",
+      "anchor": [
+        0.5,
+        1.0
+      ],
+      "review": "ok"
+    },
+    "sprout_mid": {
+      "path": "farm/sprouts/mid.png",
+      "pixel": [
+        175,
+        150
+      ],
+      "mode": "RGBA",
+      "source": "sliced",
+      "source_file": "crop_sprout_mid.png",
+      "entity_id": "mid",
+      "anchor": [
+        0.5,
+        1.0
+      ],
+      "review": "ok"
+    }
+  },
+  "plant": {
+    "ribbon": {
+      "path": "pond/plants/ribbon.png",
+      "pixel": [
+        163,
+        215
+      ],
+      "mode": "RGBA",
+      "source": "sliced",
+      "source_file": "plant_ribbon.png",
+      "entity_id": "ribbon",
+      "anchor": [
+        0.5,
+        1.0
+      ],
+      "review": "ok"
+    },
+    "broad": {
+      "path": "pond/plants/broad.png",
+      "pixel": [
+        203,
+        150
+      ],
+      "mode": "RGBA",
+      "source": "sliced",
+      "source_file": "plant_broad.png",
+      "entity_id": "broad",
+      "anchor": [
+        0.5,
+        1.0
+      ],
+      "review": "ok"
+    },
+    "tall": {
+      "path": "pond/plants/tall.png",
+      "pixel": [
+        170,
+        216
+      ],
+      "mode": "RGBA",
+      "source": "sliced",
+      "source_file": "plant_tall.png",
+      "entity_id": "tall",
+      "anchor": [
+        0.5,
+        1.0
+      ],
+      "review": "ok"
+    }
+  },
+  "item": {
+    "carrot": {
+      "path": "items/carrot.png",
+      "pixel": [
+        123,
+        189
+      ],
+      "mode": "RGBA",
+      "source": "sliced",
+      "source_file": "item_carrot.png",
+      "entity_id": "carrot",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "review": "ok"
+    },
+    "berry": {
+      "path": "items/berry.png",
+      "pixel": [
+        122,
+        155
+      ],
+      "mode": "RGBA",
+      "source": "sliced",
+      "source_file": "item_berry.png",
+      "entity_id": "berry",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "review": "ok"
+    }
+  },
+  "prop": {
+    "crab": {
+      "path": "pond/crab.png",
+      "pixel": [
+        193,
+        146
+      ],
+      "mode": "RGBA",
+      "source": "sliced",
+      "source_file": "crab.png",
+      "entity_id": "crab",
+      "anchor": [
+        0.5,
+        1.0
+      ],
+      "review": "ok"
+    },
+    "wateringcan": {
+      "path": "props/wateringcan.png",
+      "pixel": [
+        206,
+        135
+      ],
+      "mode": "RGBA",
+      "source": "sliced",
+      "source_file": "prop_wateringcan.png",
+      "entity_id": "wateringcan",
+      "anchor": [
+        0.5,
+        1.0
+      ],
+      "review": "ok"
+    },
+    "fence": {
+      "path": "props/fence.png",
+      "pixel": [
+        204,
+        143
+      ],
+      "mode": "RGBA",
+      "source": "sliced",
+      "source_file": "prop_fence.png",
+      "entity_id": "fence",
+      "anchor": [
+        0.5,
+        1.0
+      ],
+      "review": "ok"
+    }
+  },
+  "missing": {
+    "pet:animation": "源图只有清醒/睡眠两张静态图，其余状态回退到清醒静止图，没有用交替或拉伸伪造动画。",
+    "crop:stages": "以下作物的阶段数少于 4，部分逻辑阶段复用上一张：carrot、wheat、berry"
+  },
+  "unused": {
+    "fish_gray_catfish": "鲶鱼形（有触须），项目 8 种鱼里没有对应物种",
+    "crop_tomato_plant": "项目 8 种作物里没有番茄",
+    "art_ready/cactus_stage_*/": "与拼版切图同源，仅在大尺寸版本更优时使用"
+  },
+  "scenes": {
+    "pond": {
+      "path": "scenes/pond_clear.png",
+      "fit": "cover",
+      "decorative": true
+    }
+  }
+}

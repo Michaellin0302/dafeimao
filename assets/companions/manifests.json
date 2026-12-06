@@ -1,0 +1,330 @@
+{
+ "cat/cream": {
+  "species": "cat",
+  "look": "cream",
+  "canvas": [
+   160,
+   150
+  ],
+  "anchor": [
+   80,
+   146
+  ],
+  "bubble": [
+   8,
+   4,
+   152,
+   44
+  ],
+  "interaction": [
+   26,
+   14,
+   134,
+   146
+  ],
+  "frames": {
+   "idle": {
+    "frames": [
+     "idle_00.png",
+     "idle_01.png"
+    ],
+    "fps": 6,
+    "loop": true
+   },
+   "blink": {
+    "frames": [
+     "blink_00.png"
+    ],
+    "fps": 4,
+    "loop": false
+   },
+   "happy": {
+    "frames": [
+     "happy_00.png",
+     "happy_01.png"
+    ],
+    "fps": 4,
+    "loop": false
+   },
+   "eat": {
+    "frames": [
+     "eat_00.png",
+     "eat_01.png"
+    ],
+    "fps": 6,
+    "loop": true
+   },
+   "play": {
+    "frames": [
+     "play_00.png",
+     "play_01.png"
+    ],
+    "fps": 6,
+    "loop": true
+   },
+   "sleep": {
+    "frames": [
+     "sleep_00.png"
+    ],
+    "fps": 4,
+    "loop": false
+   },
+   "wake": {
+    "frames": [
+     "wake_00.png",
+     "wake_01.png"
+    ],
+    "fps": 4,
+    "loop": false
+   }
+  },
+  "fallback": "idle",
+  "status": "provisional"
+ },
+ "cat/peach": {
+  "species": "cat",
+  "look": "peach",
+  "canvas": [
+   160,
+   150
+  ],
+  "anchor": [
+   80,
+   146
+  ],
+  "bubble": [
+   8,
+   4,
+   152,
+   44
+  ],
+  "interaction": [
+   26,
+   14,
+   134,
+   146
+  ],
+  "frames": {
+   "idle": {
+    "frames": [
+     "idle_00.png",
+     "idle_01.png"
+    ],
+    "fps": 6,
+    "loop": true
+   },
+   "blink": {
+    "frames": [
+     "blink_00.png"
+    ],
+    "fps": 4,
+    "loop": false
+   },
+   "happy": {
+    "frames": [
+     "happy_00.png",
+     "happy_01.png"
+    ],
+    "fps": 4,
+    "loop": false
+   },
+   "eat": {
+    "frames": [
+     "eat_00.png",
+     "eat_01.png"
+    ],
+    "fps": 6,
+    "loop": true
+   },
+   "play": {
+    "frames": [
+     "play_00.png",
+     "play_01.png"
+    ],
+    "fps": 6,
+    "loop": true
+   },
+   "sleep": {
+    "frames": [
+     "sleep_00.png"
+    ],
+    "fps": 4,
+    "loop": false
+   },
+   "wake": {
+    "frames": [
+     "wake_00.png",
+     "wake_01.png"
+    ],
+    "fps": 4,
+    "loop": false
+   }
+  },
+  "fallback": "idle",
+  "status": "provisional"
+ },
+ "dog/oatmeal": {
+  "species": "dog",
+  "look": "oatmeal",
+  "canvas": [
+   160,
+   150
+  ],
+  "anchor": [
+   80,
+   146
+  ],
+  "bubble": [
+   8,
+   4,
+   152,
+   44
+  ],
+  "interaction": [
+   26,
+   14,
+   134,
+   146
+  ],
+  "frames": {
+   "idle": {
+    "frames": [
+     "idle_00.png",
+     "idle_01.png"
+    ],
+    "fps": 6,
+    "loop": true
+   },
+   "blink": {
+    "frames": [
+     "blink_00.png"
+    ],
+    "fps": 4,
+    "loop": false
+   },
+   "happy": {
+    "frames": [
+     "happy_00.png",
+     "happy_01.png"
+    ],
+    "fps": 4,
+    "loop": false
+   },
+   "eat": {
+    "frames": [
+     "eat_00.png",
+     "eat_01.png"
+    ],
+    "fps": 6,
+    "loop": true
+   },
+   "play": {
+    "frames": [
+     "play_00.png",
+     "play_01.png"
+    ],
+    "fps": 6,
+    "loop": true
+   },
+   "sleep": {
+    "frames": [
+     "sleep_00.png"
+    ],
+    "fps": 4,
+    "loop": false
+   },
+   "wake": {
+    "frames": [
+     "wake_00.png",
+     "wake_01.png"
+    ],
+    "fps": 4,
+    "loop": false
+   }
+  },
+  "fallback": "idle",
+  "status": "provisional"
+ },
+ "dog/caramel": {
+  "species": "dog",
+  "look": "caramel",
+  "canvas": [
+   160,
+   150
+  ],
+  "anchor": [
+   80,
+   146
+  ],
+  "bubble": [
+   8,
+   4,
+   152,
+   44
+  ],
+  "interaction": [
+   26,
+   14,
+   134,
+   146
+  ],
+  "frames": {
+   "idle": {
+    "frames": [
+     "idle_00.png",
+     "idle_01.png"
+    ],
+    "fps": 6,
+    "loop": true
+   },
+   "blink": {
+    "frames": [
+     "blink_00.png"
+    ],
+    "fps": 4,
+    "loop": false
+   },
+   "happy": {
+    "frames": [
+     "happy_00.png",
+     "happy_01.png"
+    ],
+    "fps": 4,
+    "loop": false
+   },
+   "eat": {
+    "frames": [
+     "eat_00.png",
+     "eat_01.png"
+    ],
+    "fps": 6,
+    "loop": true
+   },
+   "play": {
+    "frames": [
+     "play_00.png",
+     "play_01.png"
+    ],
+    "fps": 6,
+    "loop": true
+   },
+   "sleep": {
+    "frames": [
+     "sleep_00.png"
+    ],
+    "fps": 4,
+    "loop": false
+   },
+   "wake": {
+    "frames": [
+     "wake_00.png",
+     "wake_01.png"
+    ],
+    "fps": 4,
+    "loop": false
+   }
+  },
+  "fallback": "idle",
+  "status": "provisional"
+ }
+}

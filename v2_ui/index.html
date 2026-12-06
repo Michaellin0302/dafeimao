@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' http://127.0.0.1:*; font-src 'self'; object-src 'none'; base-uri 'none'">
+  <title>大肥猫</title>
+  <link rel="stylesheet" href="styles.css?build=V2-R12">
+</head>
+<body class="theme-light" data-state="loading">
+
+  <!-- 启动骨架：窗口一出现就先给这个，不白屏 -->
+  <div class="boot" id="boot" role="status" aria-live="polite">
+    <div class="boot-window">
+      <div class="boot-side">
+        <div class="skeleton skeleton-logo"></div>
+        <div class="skeleton skeleton-line w70"></div>
+        <div class="skeleton skeleton-line w90"></div>
+        <div class="skeleton skeleton-line w80"></div>
+      </div>
+      <div class="boot-main">
+        <div class="skeleton skeleton-line w30 small"></div>
+        <div class="skeleton skeleton-clock"></div>
+        <div class="skeleton skeleton-line w50"></div>
+        <div class="boot-row">
+          <div class="skeleton skeleton-card"></div>
+          <div class="skeleton skeleton-card"></div>
+        </div>
+      </div>
+      <p class="boot-text" id="boot-text">正在把大肥猫摆好…</p>
+      <button class="boot-retry" id="boot-retry" type="button" hidden>重试</button>
+    </div>
+  </div>
+
+  <main class="app-window" id="app" hidden>
+    <!-- 渲染出错时的兜底提示：数据没丢，只是某个部分没画出来 -->
+    <div class="render-warning" id="render-warning" role="status" hidden></div>
+    <aside class="sidebar">
+      <div class="brand drag-region">
+        <img class="brand-mark" src="assets/icon.png" alt="">
+        <div class="brand-text">
+          <div class="brand-name">大肥猫</div>
+          <div class="brand-note">今天按自己的节奏来</div><div class="build-mark">V2-R12</div>
+        </div>
+      </div>
+
+      <nav class="nav" id="nav">
+        <button class="nav-item active" type="button" data-page="overview"><span class="nav-dot"></span>概览</button>
+        <button class="nav-item" type="button" data-page="notes"><span class="nav-dot"></span>便笺</button>
+        <button class="nav-item" type="button" data-page="todos"><span class="nav-dot"></span>待办</button>
+        <button class="nav-item" type="button" data-page="settings"><span class="nav-dot"></span>设置</button>
+      </nav>
+
+      <div class="sidebar-foot">
+        <button class="pet-recover-button" id="pet-recover-direct" type="button">找回团子</button>
+        <span class="pet-runtime-status" id="pet-runtime-status" role="status">正在检查桌宠…</span>
+        <button class="quiet-chip" id="quiet-chip" type="button" title="安静一会儿">
+          <span class="quiet-dot"></span><span id="quiet-chip-text">安静一会儿</span>
+        </button>
+
+        <!-- 桌宠是独立窗口，这里只放一个「置顶/不遮挡」的小开关 -->
+        <label class="pet-stay" id="pet-stay-row" title="让团子的窗口始终在最前面">
+          <span class="pet-stay-dot"></span>
+          <span>团子置顶</span>
+          <button class="switch tiny" type="button" data-setting="pet_stay_on_top" aria-label="团子置顶"></button>
+        </label>
+      </div>
+    </aside>
+
+    <section class="content">
+      <div class="window-actions drag-region">
+        <button type="button" id="act-top" title="置顶">置顶</button>
+        <button type="button" id="act-hide" title="隐藏">隐藏</button>
+        <button type="button" id="act-more" title="更多">更多 <span class="caret">▾</span></button>
+      </div>
+      <div class="menu-popover" id="more-menu" hidden>
+        <button type="button" data-more="summary">今日小结</button>
+        <button type="button" data-more="quiet">安静一会儿</button>
+        <button type="button" data-more="pet-recover">找回团子（回到屏幕内）</button>
+        <button type="button" data-more="pet">叫出团子 / 收起团子</button>
+        <button type="button" data-more="open-data">打开数据文件夹</button>
+        <div class="menu-sep"></div>
+        <button type="button" data-more="hide">收起大肥猫</button>
+        <button type="button" data-more="quit" class="danger">退出大肥猫</button>
+      </div>
+
+      <div class="page-deck">
+      <!-- 失败页：数据没读到，绝不伪装成 0 -->
+      <div class="page page-message" id="page-failed" hidden>
+        <div class="failed-card">
+          <h1>数据暂时没读出来</h1>
+          <p id="failed-copy">大肥猫这次没有拿到你的数据。</p>
+          <p class="failed-hint" id="failed-hint">你的便笺和待办应该还在本地文件里，重新试一次就好。</p>
+          <div class="failed-actions">
+            <button class="btn btn-primary" type="button" id="failed-retry">重试</button>
+            <button class="btn btn-soft" type="button" id="failed-open-data">打开数据文件夹</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 概览 -->
+      <div class="page active" id="page-overview">
+        <div class="eyebrow" id="ov-day">—</div>
+        <div class="clock" id="ov-clock">--:--</div>
+        <div class="clock-note" id="ov-clock-note"></div>
+
+        <div class="status-row">
+          <span class="phase-pill" id="ov-phase">工作中</span>
+          <span class="remaining" id="ov-remaining">距离下班 —</span>
+        </div>
+
+        <div class="progress-track" id="ov-progress"><div class="progress-fill" id="ov-progress-fill"></div></div>
+
+        <div class="primary-actions">
+          <button class="btn btn-primary" type="button" id="ov-write">写张便笺</button>
+          <button class="btn btn-soft" type="button" id="ov-quick">先放这里</button>
+          <span class="quiet-inline" id="ov-quiet" hidden>安静中</span>
+        </div>
+
+        <!-- 先放这里：就地写一句，不用离开概览、不用分类 -->
+        <div class="quick-capture" id="quick-capture" hidden>
+          <textarea id="quick-input" rows="2" maxlength="280"
+                    placeholder="想到什么，直接写在这里，会自动存成一张便笺。"></textarea>
+          <div class="quick-actions">
+            <span class="quick-hint" id="quick-hint">Esc 收起 · Ctrl+Enter 存下</span>
+            <button class="btn btn-primary small" type="button" id="quick-save">存下</button>
+          </div>
+        </div>
+
+        <div class="quote-line">
+          <span class="quote-label">每日一句</span>
+          <span class="quote-text" id="ov-quote">…</span>
+        </div>
+
+        <div class="overview-cards">
+        <section class="card tasks-card">
+          <header class="card-head">
+            <div><h2>接下来</h2><p id="ov-task-count">最多三件</p></div>
+            <button class="text-link" type="button" data-page="todos">全部待办 <span>›</span></button>
+          </header>
+          <div class="task-list" id="ov-task-list"></div>
+          <footer class="card-footer" id="ov-task-foot">写下来，就不用一直记在心里。</footer>
+        </section>
+
+        <section class="card world-card">
+          <header class="card-head">
+            <div><h2>此刻心情</h2><p>选个表情，只留今天。</p></div>
+          </header>
+          <div class="daily-mood">
+            <button type="button" id="mood-toggle" aria-expanded="false" aria-controls="mood-options">此刻心情 · 选个表情</button>
+            <div id="mood-options" hidden role="group" aria-label="此刻心情"></div>
+            <span class="mood-caption">只留今天，想换就换。</span>
+          </div>
+        </section>
+        </div>
+      </div>
+
+      <!-- 便笺 -->
+      <div class="page" id="page-notes">
+        <div class="page-title">
+          <div><h1>便笺</h1><p>想到什么，就先放在这里。</p></div>
+          <button class="btn btn-primary small" type="button" id="note-new">＋ 新建</button>
+        </div>
+        <section class="card notes-list">
+          <header class="card-head"><div><h2>所有便笺</h2><p id="note-count">0 张</p></div></header>
+          <div class="note-scroll" id="notes-list"></div>
+        </section>
+        <section class="card note-editor" id="note-editor">
+          <div class="editor-head">
+            <input class="note-title-input" id="note-title" placeholder="无标题" maxlength="60">
+            <div class="color-dots" id="note-colors"></div>
+            <button class="text-link danger-text" type="button" id="note-delete">删除</button>
+          </div>
+          <textarea id="note-body" placeholder="写点什么，想到哪写到哪……"></textarea>
+          <footer class="editor-foot"><span id="note-updated">—</span><span id="note-chars">0 字</span></footer>
+        </section>
+        <div class="editor-empty" id="editor-empty" hidden>
+          <p>还没有选中便笺。</p>
+          <button class="btn btn-primary small" type="button" id="note-new-2">先放一句话进来</button>
+        </div>
+      </div>
+
+      <!-- 待办 -->
+      <div class="page" id="page-todos">
+        <div class="page-title"><div><h1>待办</h1><p>这些事可以先放在这里。</p></div></div>
+
+        <section class="card todo-entry">
+          <input class="todo-input" id="todo-input" placeholder="今天要做什么？写一句就好" maxlength="200">
+          <div class="todo-meta">
+            <span class="meta-label">优先级</span>
+            <button class="chip" type="button" data-priority="1">高</button>
+            <button class="chip active" type="button" data-priority="2">中</button>
+            <button class="chip" type="button" data-priority="3">低</button>
+            <span class="sep"></span>
+            <span class="meta-label">截止</span>
+            <button class="chip" type="button" id="due-today">今天</button>
+            <button class="chip" type="button" id="due-tomorrow">明天</button>
+            <button class="date-trigger" type="button" id="date-trigger"><span id="due-label">选择日期</span><i class="cal-icon"></i></button>
+            <button class="reminder-trigger" type="button" id="reminder-trigger"><i class="bell-icon"></i><span id="reminder-label">不提醒</span></button>
+            <button class="btn btn-primary small" type="button" id="add-todo">添加</button>
+          </div>
+          <div class="form-error" id="todo-error" hidden></div>
+
+          <div class="date-popover" id="date-popover" hidden>
+            <div class="date-head"><button type="button" id="prev-month">‹</button><strong id="month-label">—</strong><button type="button" id="next-month">›</button></div>
+            <div class="date-week"><span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span></div>
+            <div class="date-grid" id="date-grid"></div>
+            <div class="date-foot"><button type="button" id="date-clear">清除日期</button><button type="button" id="date-confirm">确定</button></div>
+          </div>
+
+          <div class="reminder-popover" id="reminder-popover" hidden>
+            <strong>提醒时间</strong>
+            <p>只在你想被提醒的时候出现。不提醒也完全可以。</p>
+            <div class="time-chips" id="time-chips">
+              <button class="chip" type="button" data-time="09:00">09:00</button>
+              <button class="chip" type="button" data-time="12:00">12:00</button>
+              <button class="chip" type="button" data-time="15:00">15:00</button>
+              <button class="chip" type="button" data-time="18:00">18:00</button>
+            </div>
+            <div class="custom-time"><span>自定义</span><input type="time" id="reminder-time" value="15:00"></div>
+            <p class="reminder-hint" id="reminder-hint">今天的这个时间已经过去了的话，会放到明天同一时间。</p>
+            <div class="reminder-actions"><button type="button" id="reminder-off">不提醒</button><button type="button" id="reminder-confirm">确定</button></div>
+          </div>
+        </section>
+
+        <section class="card todo-list">
+          <header class="todo-tabs" id="todo-tabs">
+            <button class="active" type="button" data-filter="open">未完成</button>
+            <button type="button" data-filter="all">全部</button>
+            <button type="button" data-filter="done">已完成</button>
+            <span id="todo-tab-count">0 条</span>
+          </header>
+          <div class="todo-scroll" id="todos-list"></div>
+          <footer class="list-note">写下来，就不用一直记在心里。</footer>
+        </section>
+      </div>
+
+      <!-- 设置 -->
+      <div class="page" id="page-settings">
+        <div class="page-title"><div><h1>设置</h1><p>把大肥猫调成你喜欢的样子。</p></div></div>
+        <section class="card settings-card schedule-card">
+          <header class="card-head"><div><h2>作息时间</h2><p>上午、午休、下午分开设置</p></div></header>
+          <div class="setting-row"><span>上午</span><input id="t-morning-start" type="time"><b>—</b><input id="t-morning-end" type="time"></div>
+          <div class="setting-row"><span>午休</span><input id="t-lunch-start" type="time"><b>—</b><input id="t-lunch-end" type="time"></div>
+          <div class="setting-row"><span>下午</span><input id="t-afternoon-start" type="time"><b>—</b><input id="t-afternoon-end" type="time"></div>
+          <div class="workdays" id="workdays">
+            <span>工作日</span>
+            <button class="day" type="button" data-day="1">一</button>
+            <button class="day" type="button" data-day="2">二</button>
+            <button class="day" type="button" data-day="3">三</button>
+            <button class="day" type="button" data-day="4">四</button>
+            <button class="day" type="button" data-day="5">五</button>
+            <button class="day" type="button" data-day="6">六</button>
+            <button class="day" type="button" data-day="7">日</button>
+          </div>
+        </section>
+        <section class="card settings-card look-card">
+          <header class="card-head"><div><h2>界面</h2><p>外观、字体和第一屏</p></div></header>
+          <div class="setting-line"><span>外观</span><div class="theme-pills" id="theme-pills">
+            <button class="pill active" type="button" data-theme="system">跟随系统</button>
+            <button class="pill" type="button" data-theme="light">浅蓝</button>
+            <button class="pill" type="button" data-theme="dark">深绿</button>
+            <button class="pill" type="button" data-theme="orange">暖橙</button>
+            <button class="pill" type="button" data-theme="warm">暖纸</button>
+          </div></div>
+          <div class="setting-line"><span>字体</span><div class="theme-pills" id="font-pills">
+            <button class="pill" type="button" data-font="kaiti">楷体</button>
+            <button class="pill active" type="button" data-font="yahei">雅黑</button>
+          </div></div>
+          <div class="setting-line"><span>窗口置顶</span><button class="switch" type="button" data-setting="always_on_top" aria-label="窗口置顶"></button></div>
+          <div class="setting-line"><span>显示秒（倒计时逐秒跳动）</span><button class="switch" type="button" data-setting="show_seconds" aria-label="显示秒"></button></div>
+          <div class="setting-line"><span>显示进度条</span><button class="switch" type="button" data-setting="show_progress" aria-label="显示进度条"></button></div>
+          <div class="setting-line"><span>团子偶尔小声说话</span><button class="switch" type="button" data-setting="pet_bubbles" aria-label="团子说话"></button></div>
+          <div class="setting-line"><span>上班时每小时提醒喝水休息</span><button class="switch" type="button" data-setting="rest_remind_enabled" aria-label="喝水提醒"></button></div>
+        </section>
+        <section class="card settings-card about-card">
+          <header class="card-head"><div><h2>关于大肥猫</h2><p id="about-version">—</p></div></header>
+          <p class="about-copy">你的便笺、待办和记录只保存在本机，不联网、不上传。</p>
+          <p class="about-health" id="about-health" hidden></p>
+          <div class="about-actions">
+            <button class="text-link" type="button" id="about-data">打开数据文件夹 <span>›</span></button>
+            <span class="about-path" id="about-path">—</span>
+          </div>
+        </section>
+      </div>
+      </div><!-- page-deck -->
+    </section>
+
+    <!-- 今日小结：只有用户主动打开 -->
+    <div class="modal-backdrop" id="summary-modal" hidden>
+      <section class="summary-card" role="dialog" aria-modal="true" aria-labelledby="summary-title">
+        <span class="summary-kicker" id="summary-kicker">TODAY</span>
+        <h2 id="summary-title">今天先到这里，也可以。</h2>
+        <p class="summary-sub">这些只是今天发生的事实，不用拿来评分。</p>
+        <div class="summary-stats">
+          <div><strong id="summary-done">0</strong><span>完成待办</span></div>
+          <div><strong id="summary-notes">0</strong><span>写下的便笺</span></div>
+          <div><strong id="summary-pats">0</strong><span>摸摸团子</span></div>
+        </div>
+        <p class="summary-quote" id="summary-quote">剩下的明天再说。</p>
+        <div class="summary-actions">
+          <button class="btn btn-soft" type="button" id="summary-stay">再待一会儿</button>
+          <button class="btn btn-primary" type="button" id="summary-away">收工，明天见</button>
+        </div>
+      </section>
+    </div>
+
+    <!-- 右下角提醒卡：持久，最多 2 条 -->
+    <aside class="reminder-toasts" id="reminder-toasts" aria-live="polite"></aside>
+
+    <!-- 轻提示（保存成功 / 撤销） -->
+    <div class="toastbar" id="toastbar" hidden>
+      <span id="toastbar-text"></span>
+      <button type="button" id="toastbar-undo" hidden>撤销</button>
+    </div>
+
+    <!-- 通用弹层：小卖部 / 仓库 / 安静一会儿 -->
+    <div class="modal-backdrop" id="sheet-modal" hidden>
+      <section class="sheet-card" role="dialog" aria-modal="true">
+        <header><h2 id="sheet-title">—</h2><button class="sheet-close" type="button" id="sheet-close">×</button></header>
+        <div class="sheet-body" id="sheet-body"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="app.js?build=V2-R12"></script>
+  <script src="host.js?build=V2-R12"></script>
+</body>
+</html>

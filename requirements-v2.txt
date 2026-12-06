@@ -1,0 +1,5 @@
+# 大肥猫 V2 运行依赖（只有这一项）
+# 主界面用 pywebview（Windows 上走 WebView2），桌宠用 Python 自带的 tkinter。
+# 装法：在联网环境里 pip install -r requirements-v2.txt，装好后拷到目标机器。
+# 运行时完全离线：不联网、不现场安装、不用 CDN。
+pywebview>=4.4

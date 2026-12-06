@@ -1,0 +1,55 @@
+__pycache__/
+*.py[cod]
+*.pyo
+data/
+portable.txt
+tests/_tmp*/
+error.log
+*.bak
+.venv/
+venv/
+
+# 自检工具产生的临时目录
+.probe*/
+docs/readme/_raw/
+
+# 调试符号
+*.pdb
+*.bak
+*.bak_*
+
+# 打包产物（CI 会重新生成，不需要进仓库）
+dist/
+build/
+build_installer/
+*.spec.bak
+
+# macOS 打包用的 venv 和产物
+.venv-mac/
+*.app/
+*.dmg
+
+# macOS 系统文件
+.DS_Store
+._*
+
+# ---- 不进仓库的大件（本地保留，CI 打包不需要）----
+# 文档里的截图和导出的 docx/pdf 占 20MB+，跟构建无关
+docs/readme/
+docs/art/
+docs/v2_screenshots/
+docs/*.docx
+docs/*.pdf
+# 美术源素材：CI 只用到 assets/art 里的成品
+art_source/
+art_ready/
+# Windows 离线依赖快照：mac/Linux 用不上，CI 也不装它
+wheels/
+# V1（tkinter 版）用的大字库，V2 依赖系统字体
+features/assets/fonts/
+# 小世界（农场/鱼塘）删除后遗留的美术资源，运行时已不引用
+assets/art/farm/
+assets/art/pond/
+assets/art/items/
+assets/art/scenes/pond_*.png
+
